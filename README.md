@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi 👋, I'm Sai Ganesh  <br><br>💻 Full Stack Developer with nearly 2 years of hands-on experience building<br>responsive dashboards and web applications using Angular, React, and the MERN stack.<br><br>📊 I’ve worked at IIT Hyderabad on telecom and 5G research projects, where I designed<br>real-time KPI dashboards, integrated REST APIs with Open5GS, SMO, and ONAP, and built<br>interactive data visualizations using Chart.js.<br><br>✨ I enjoy creating scalable, user-friendly applications that simplify complex<br>monitoring and analysis while focusing on clean UI and performance.<br>
+Hi 👋, I'm Sai Ganesh  <br><br>💻 Full Stack Developer with 2+ years of hands-on experience building<br>responsive dashboards and web applications using Angular, React, and the MERN stack.<br><br>📊 I’ve worked at IIT Hyderabad on telecom and 5G research projects, where I designed<br>real-time KPI dashboards, integrated REST APIs with Open5GS, SMO, and ONAP, and built<br>interactive data visualizations using Chart.js.<br><br>✨ I enjoy creating scalable, user-friendly applications that simplify complex<br>monitoring and analysis while focusing on clean UI and performance.<br>
 
 
 ## 🌐 Socials:
