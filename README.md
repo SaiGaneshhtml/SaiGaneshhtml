@@ -98,20 +98,18 @@ I like making complex monitoring and analysis feel simple, with clean UI, solid 
 
 ## 🚀 Featured Projects
 
-<!-- TODO: replace REPO_NAME_1 and REPO_NAME_2 with your actual repo names. -->
+### 🔐 Fullstack Security Audit Platform
 
-<div align="center">
+![Angular](https://img.shields.io/badge/Angular%2018-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT%20%2B%20RBAC-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Tests](https://img.shields.io/badge/Unit%20Tests-61-2EA043?style=for-the-badge)
 
-<a href="https://github.com/SaiGaneshhtml/REPO_NAME_1">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=SaiGaneshhtml&repo=REPO_NAME_1&theme=tokyonight&hide_border=true" width="48%"/>
-</a>
-<a href="https://github.com/SaiGaneshhtml/REPO_NAME_2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=SaiGaneshhtml&repo=REPO_NAME_2&theme=tokyonight&hide_border=true" width="48%"/>
-</a>
+Angular 18 standalone frontend, Node.js/Express API, MongoDB, role-based access control, Docker Compose.
 
-</div>
-
-**🔐 Fullstack Security Audit Platform** — Angular 18 (standalone), Node.js/Express, MongoDB, JWT with RBAC, Docker Compose, 61 unit tests. [GitHub](https://github.com/SaiGaneshhtml/REPO_NAME_1) · [Live](https://saiganesh-dinavahi.netlify.app)
+[🔗 Live demo](https://saiganesh-dinavahi.netlify.app/) · [📁 All my repositories](https://github.com/SaiGaneshhtml?tab=repositories)
 
 ---
 
@@ -119,13 +117,16 @@ I like making complex monitoring and analysis feel simple, with clean UI, solid 
 
 <div align="center">
 
-<!-- Dark mode -->
-<img src="https://github-readme-stats.vercel.app/api?username=SaiGaneshhtml&show_icons=true&theme=tokyonight&hide_border=true&count_private=true#gh-dark-mode-only" height="165" alt="stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaiGaneshhtml&layout=compact&theme=tokyonight&hide_border=true#gh-dark-mode-only" height="165" alt="top languages"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/3-stats.svg">
+  <img src="./profile-summary-card-output/default/3-stats.svg" alt="GitHub stats" width="48%"/>
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/2-most-commit-language.svg">
+  <img src="./profile-summary-card-output/default/2-most-commit-language.svg" alt="Most used languages" width="48%"/>
+</picture>
 
-<!-- Light mode -->
-<img src="https://github-readme-stats.vercel.app/api?username=SaiGaneshhtml&show_icons=true&theme=default&hide_border=true&count_private=true#gh-light-mode-only" height="165" alt="stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaiGaneshhtml&layout=compact&theme=default&hide_border=true#gh-light-mode-only" height="165" alt="top languages"/>
+![Followers](https://img.shields.io/github/followers/SaiGaneshhtml?style=for-the-badge&logo=github&label=Followers)
 
 </div>
 
