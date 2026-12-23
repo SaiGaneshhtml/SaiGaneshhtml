@@ -16,7 +16,7 @@ text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}
 @keyframes pulse{0%{opacity:.9;transform:scale(.4)}100%{opacity:0;transform:scale(3)}}
 @keyframes eq{from{transform:scaleY(.25)}to{transform:scaleY(1)}}
 @keyframes dash{to{stroke-dashoffset:-48}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}.role:first-of-type{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.first{opacity:1}.wave{opacity:.3}}
 </style>
 <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
 <path class="flow" d="M300 278 C 420 240, 500 310, 620 270 S 820 230, 1010 176" opacity=".7"/>
@@ -25,6 +25,6 @@ text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}
 <path d="M1010 162 L984 248 M1010 162 L1036 248 M993 218 L1027 218" stroke="#a78bfa" stroke-width="4" fill="none" stroke-linecap="round"/>
 <text class="name" x="70" y="108">Sai Ganesh Dinavahi</text>
 <text class="title" x="72" y="156">Full Stack Developer · Angular · React · Node.js · AI</text>
-<text class="role" x="72" y="208" style="animation-delay:0s">Real-time dashboards in Angular + RxJS</text><text class="role" x="72" y="208" style="animation-delay:3s">APIs with Node.js, Express and MongoDB</text><text class="role" x="72" y="208" style="animation-delay:6s">Building with Python and agentic AI</text>
+<text class="role first" x="72" y="208" style="animation-delay:0s">Real-time dashboards in Angular + RxJS</text><text class="role" x="72" y="208" style="animation-delay:3s">APIs with Node.js, Express and MongoDB</text><text class="role" x="72" y="208" style="animation-delay:6s">Building with Python and agentic AI</text>
 <rect class="bar" x="72" y="262" width="8" height="28" rx="2" style="animation-delay:0.00s"/><rect class="bar" x="86" y="262" width="8" height="28" rx="2" style="animation-delay:0.17s"/><rect class="bar" x="100" y="262" width="8" height="28" rx="2" style="animation-delay:0.34s"/><rect class="bar" x="114" y="262" width="8" height="28" rx="2" style="animation-delay:0.51s"/><rect class="bar" x="128" y="262" width="8" height="28" rx="2" style="animation-delay:0.68s"/><rect class="bar" x="142" y="262" width="8" height="28" rx="2" style="animation-delay:0.85s"/><rect class="bar" x="156" y="262" width="8" height="28" rx="2" style="animation-delay:1.02s"/><rect class="bar" x="170" y="262" width="8" height="28" rx="2" style="animation-delay:1.19s"/><rect class="bar" x="184" y="262" width="8" height="28" rx="2" style="animation-delay:0.06s"/><rect class="bar" x="198" y="262" width="8" height="28" rx="2" style="animation-delay:0.23s"/><rect class="bar" x="212" y="262" width="8" height="28" rx="2" style="animation-delay:0.40s"/><rect class="bar" x="226" y="262" width="8" height="28" rx="2" style="animation-delay:0.57s"/><rect class="bar" x="240" y="262" width="8" height="28" rx="2" style="animation-delay:0.74s"/><rect class="bar" x="254" y="262" width="8" height="28" rx="2" style="animation-delay:0.91s"/>
 </svg>
