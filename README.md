@@ -1,46 +1,56 @@
-<!-- ============ HEADER ============ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Sai%20Ganesh%20Dinavahi&fontSize=48&fontAlignY=36&desc=Full%20Stack%20Developer%20%C2%B7%20Angular%20%C2%B7%20React%20%C2%B7%20TypeScript&descAlignY=58&descSize=18" alt="header" width="100%"/>
-
-<a href="https://github.com/SaiGaneshhtml">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=640&lines=Building+real-time+dashboards+for+5G+networks;Angular+%2B+RxJS+%2B+TypeScript+(strict);%F0%9F%A4%96+Now+exploring+AI+Agents+%26+Gen+AI;Turning+complex+telemetry+into+clean+UI" alt="Typing SVG" />
-</a>
+<img src="./assets/banner.svg" alt="Sai Ganesh Dinavahi, Full Stack Developer" width="100%"/>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-saiganesh--dinavahi-2F81F7?style=for-the-badge&logo=netlify&logoColor=white)](https://saiganesh-dinavahi.netlify.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2F81F7?style=for-the-badge&logo=netlify&logoColor=white)](https://saiganesh-dinavahi.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sai-ganesh-dinavahi-aa23b120a)
 [![Email](https://img.shields.io/badge/Email-Say%20Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saidinavahi42@gmail.com)
-![AI Agents](https://img.shields.io/badge/Exploring-AI%20Agents%20%26%20Gen%20AI-8A2BE2?style=for-the-badge&logo=anthropic&logoColor=white)
-![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Frontend%20%2F%20Full%20Stack-2EA043?style=for-the-badge)
+![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Full%20Stack%20Developer-2EA043?style=for-the-badge)
 
 </div>
 
-<div align="center">
+## ⚡ At a glance
 
-**Frontend Engineer · Angular, RxJS, TypeScript · Building real-time dashboards for 5G/O-RAN at IIT Hyderabad**
+| 💼 Experience | 🏢 Now | 🎯 Looking for | 📍 Location |
+|:---:|:---:|:---:|:---:|
+| **Close to 3 years** | **IIT Hyderabad**<br/>(WiSig Networks) | **Full Stack Developer** roles | **Hyderabad** or remote |
 
-🎯 **Looking for:** Frontend / Full Stack roles (Angular, React, TypeScript), Hyderabad or remote
+## 👋 What I do
 
-</div>
+I build responsive dashboards and web apps with **Angular, React, Node.js and MongoDB**, and I'm building with **Python and agentic AI**. On a 5G O-RAN research platform, I have:
 
----
-
-## 👋 About Me
-
-I'm a **Full Stack Developer with 2+ years of experience** building responsive dashboards and web apps with **Angular, React and the MERN stack**, based in Hyderabad, India.
-
-At **IIT Hyderabad (WiSig Networks)** I work on a 5G O-RAN research platform, where I:
-
-- 📡 Built **real-time KPI dashboards** and network topology visualizations for 5G/O-RAN
+- 📡 Built **real-time KPI dashboards** and network topology visualizations
 - 🔌 Integrated **REST APIs** with Open5GS, SMO and ONAP
 - 📊 Created interactive data visualizations with **Chart.js**
-- 🧩 Shipped tooling like a Git artifact manager inside the SMO-UI project
+- 🧩 Shipped tooling such as a Git artifact manager inside the SMO-UI project
 
-I like making complex monitoring and analysis feel simple, with clean UI, solid typing and good performance.
+## 🚀 Featured Projects
 
----
+### 📶 NetPulse 5G
+
+One dashboard for 5G network health: KPIs, alarms and hardware, updated live (simulated demo data).
+
+<a href="https://netpluse-5g-live.netlify.app/"><img src="https://raw.githubusercontent.com/SaiGaneshhtml/netpulse-5g/main/docs/screenshots/overview.png" alt="NetPulse 5G overview screen" width="85%"/></a>
+
+`Angular` `TypeScript` `Node.js` `Express` `MongoDB` `Docker` `GitHub Actions` · **27 backend + 84 frontend tests**
+
+[![Live demo](https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-22D3EE?style=for-the-badge&logoColor=white)](https://netpluse-5g-live.netlify.app/) [![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logoColor=white)](https://github.com/SaiGaneshhtml/netpulse-5g)
+
+### 🔐 Fullstack Security Audit Platform
+
+Security event logging with JWT login, role-based access and an admin audit dashboard.
+
+`Angular 18` `Node.js` `Express` `MongoDB` `Docker Compose` · **61 unit tests**
+
+[![Live demo](https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-22D3EE?style=for-the-badge&logoColor=white)](https://fullstack-security-audit-sg.netlify.app/) [![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logoColor=white)](https://github.com/SaiGaneshhtml/fullstack-security-audit)
+
+### 🤖 Agentic AI with Python
+
+Hands-on code covering LangGraph, RAG, LLMs, Pydantic and async Python.
+
+[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logoColor=white)](https://github.com/SaiGaneshhtml/AgenticAI)
 
 ## 🛠️ Tech Stack
 
@@ -62,75 +72,13 @@ I like making complex monitoring and analysis feel simple, with clean UI, solid 
 
 ---
 
-## 🌱 Currently
-
-| | |
-|---|---|
-| 🔭 **Working on** | SMO-UI dashboard for 5G/O-RAN at IIT Hyderabad |
-| 🤖 **Exploring** | AI agents & Gen AI engineering (see journey below) |
-| 📚 **Learning** | Python, deeper MERN |
-| 🎯 **Aiming for** | Senior Frontend / Full Stack roles, AI-adjacent frontend work |
-| 💬 **Ask me about** | Angular, RxJS patterns, real-time dashboards, 5G/O-RAN UI |
-
----
-
-## 🤖 My AI & Agents Journey
-
-> Frontend engineer moving toward **AI-adjacent work**: building the interfaces where people talk to, supervise and trust AI agents.
-
-| Stage | Focus | Status |
-|---|---|---|
-| 🐍 **Foundations** | Python basics, working with APIs and JSON | 🔄 In progress |
-| 🧠 **Gen AI** | Prompting, LLM APIs (Claude), structured outputs | 🔄 In progress |
-| 🛠️ **Agents** | Tool use, multi-step workflows, MCP | 📌 Next |
-| 🖥️ **Agent UIs** | Streaming responses, chat UX, human-in-the-loop in Angular/React | 📌 Next |
-| 🚢 **Ship it** | A developer-focused AI writing assistant (Next.js + Claude API) | 💡 Planned |
-
-**Why it fits my background:** I already turn live, noisy telemetry into clear dashboards. Agent UIs are the same problem: streaming data, state and trust.
-
-**Build log**
-- [ ] First Python script calling an LLM API
-- [ ] Tool-calling agent (e.g. query a mock 5G KPI API in plain English)
-- [ ] Streaming chat UI in Angular with RxJS
-- [ ] Publish write-up on LinkedIn / portfolio
-
----
-
-## 🚀 Featured Projects
-
-### 🔐 Fullstack Security Audit Platform
-
-![Angular](https://img.shields.io/badge/Angular%2018-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT%20%2B%20RBAC-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![Tests](https://img.shields.io/badge/Unit%20Tests-61-2EA043?style=for-the-badge)
-
-Angular 18 standalone frontend, Node.js/Express API, MongoDB, role-based access control, Docker Compose.
-
-[🔗 Live demo](https://saiganesh-dinavahi.netlify.app/) · [📁 All my repositories](https://github.com/SaiGaneshhtml?tab=repositories)
-
----
-
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/3-stats.svg">
-  <img src="./profile-summary-card-output/default/3-stats.svg" alt="GitHub stats" width="48%"/>
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/2-most-commit-language.svg">
-  <img src="./profile-summary-card-output/default/2-most-commit-language.svg" alt="Most used languages" width="48%"/>
-</picture>
-
-![Followers](https://img.shields.io/github/followers/SaiGaneshhtml?style=for-the-badge&logo=github&label=Followers)
+<img src="https://streak-stats.demolab.com/?user=SaiGaneshhtml&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" width="70%"/>
 
 </div>
-
----
 
 <div align="center">
 
