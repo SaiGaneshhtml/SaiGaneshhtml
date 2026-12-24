@@ -12,7 +12,7 @@
 
 <br/>
 
-I build web apps that people understand at first sight, from the database to the last animation. I work at **IIT Hyderabad (WiSig Networks)** on a 5G research platform, with close to 3 years of experience in **Angular, React, TypeScript and Node.js**, and I build with **Python and agentic AI**.
+I build web apps that people understand at first sight, from the database to the last animation. I work at **IIT Hyderabad (WiSig Networks)** on a 5G research platform, with nearly 3 years of experience in **Angular, React, TypeScript and Node.js**, and I build with **Python and agentic AI**.
 
 **Open to Full Stack Developer roles in Hyderabad or remote.**
 
@@ -44,11 +44,11 @@ I build web apps that people understand at first sight, from the database to the
 <p><a href="https://fullstack-security-audit-sg.netlify.app/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/SaiGaneshhtml/fullstack-security-audit">Code</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/SaiGaneshhtml/websocket-chat-demo"><img src="./assets/open-line.webp" alt="Open Line: a message flies from one person through the server to everyone" width="100%"/></a>
+<a href="https://saiganesh-dinavahi.netlify.app/open-line/"><img src="./assets/open-line.webp" alt="Open Line: a message flies from one person through the server to everyone" width="100%"/></a>
 <h3>Open Line, a WebSocket chat</h3>
 <p>Type a message and watch it fly through the server to everyone at once. Reconnects by itself when the line drops.</p>
 <p><code>Node.js</code> <code>WebSocket</code> <code>JavaScript</code> <code>12 tests</code></p>
-<p><a href="https://github.com/SaiGaneshhtml/websocket-chat-demo"><b>Code</b></a>, runs in one minute</p>
+<p><a href="https://saiganesh-dinavahi.netlify.app/open-line/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/SaiGaneshhtml/websocket-chat-demo">Code</a></p>
 </td>
 </tr>
 </table>
