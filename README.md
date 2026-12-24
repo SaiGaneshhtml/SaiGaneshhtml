@@ -53,7 +53,7 @@ I build web apps that people understand at first sight, from the database to the
 </tr>
 </table>
 
-**Also worth a look:** [Agentic AI with Python](https://github.com/SaiGaneshhtml/AgenticAI) (agents, RAG, LangGraph), a [dental clinic dashboard](https://github.com/SaiGaneshhtml/dental-clinic-dashboard) in React, and the [CI/CD pipeline](https://github.com/SaiGaneshhtml/docker-devops) that adds finished projects to my portfolio by itself.
+**Also worth a look:** [Agentic AI with Python](https://github.com/SaiGaneshhtml/AgenticAI) (agents, RAG, LangGraph), a [dental clinic dashboard](https://github.com/SaiGaneshhtml/dental-clinic-dashboard) in React ([live demo](https://dental-dashboard-app.netlify.app)), and the [CI/CD pipeline](https://github.com/SaiGaneshhtml/docker-devops) that adds finished projects to my portfolio by itself.
 
 ## At work
 
