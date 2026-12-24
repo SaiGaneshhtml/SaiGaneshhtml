@@ -1,89 +1,79 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Sai Ganesh Dinavahi, Full Stack Developer" width="100%"/>
+<a href="https://saiganesh-dinavahi.netlify.app"><img src="./assets/hero.svg" alt="Sai Ganesh Dinavahi, Full Stack Developer. A developer works on a hillside while day turns to night." width="100%"/></a>
+
+<br/><br/>
+
+<a href="https://saiganesh-dinavahi.netlify.app"><img src="./assets/btn-portfolio.svg" alt="Portfolio" height="46"/></a>&nbsp;
+<a href="https://www.linkedin.com/in/sai-ganesh-dinavahi-aa23b120a"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="46"/></a>&nbsp;
+<a href="mailto:saidinavahi42@gmail.com"><img src="./assets/btn-email.svg" alt="Email me" height="46"/></a>
+
+</div>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2F81F7?style=for-the-badge&logo=netlify&logoColor=white)](https://saiganesh-dinavahi.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sai-ganesh-dinavahi-aa23b120a)
-[![Email](https://img.shields.io/badge/Email-Say%20Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saidinavahi42@gmail.com)
-![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Full%20Stack%20Developer-2EA043?style=for-the-badge)
+I build web apps that people understand at first sight, from the database to the last animation. I work at **IIT Hyderabad (WiSig Networks)** on a 5G research platform, with close to 3 years of experience in **Angular, React, TypeScript and Node.js**, and I build with **Python and agentic AI**.
 
-</div>
+**Open to Full Stack Developer roles in Hyderabad or remote.**
 
-## ⚡ At a glance
+## Projects
 
-| 💼 Experience | 🏢 Now | 🎯 Looking for | 📍 Location |
-|:---:|:---:|:---:|:---:|
-| **Close to 3 years** | **IIT Hyderabad**<br/>(WiSig Networks) | **Full Stack Developer** roles | **Hyderabad** or remote |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://netpluse-5g-live.netlify.app/"><img src="./assets/netpulse.webp" alt="NetPulse 5G: the sun crosses the sky above five radio towers, then a storm shows where one is down" width="100%"/></a>
+<h3>NetPulse 5G</h3>
+<p>Is the mobile network healthy? Look at the sky. Live charts, alarms and a map show the rest. Runs on simulated data.</p>
+<p><code>Angular</code> <code>Node.js</code> <code>MongoDB</code> <code>Docker</code> <code>120 tests</code></p>
+<p><a href="https://netpluse-5g-live.netlify.app/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/SaiGaneshhtml/netpulse-5g">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://5g-decoded.netlify.app"><img src="./assets/5g-decoded.webp" alt="5G Decoded: a toy town, a tower taken apart and the 5G core in 3D" width="100%"/></a>
+<h3>5G Decoded</h3>
+<p>Follow one message from a phone to the internet through a 3D world you can turn and take apart. No jargon needed.</p>
+<p><code>Three.js</code> <code>JavaScript</code> <code>Tailwind CSS</code></p>
+<p><a href="https://5g-decoded.netlify.app"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/SaiGaneshhtml/5g-decoded">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://fullstack-security-audit-sg.netlify.app/"><img src="./assets/front-desk.webp" alt="Front Desk: people walk to a gate that opens or stays shut" width="100%"/></a>
+<h3>Front Desk, a security audit log</h3>
+<p>Every sign-in is a knock on the door. See who got in, who was turned away, and who is guessing passwords.</p>
+<p><code>Angular</code> <code>Express</code> <code>MongoDB</code> <code>JWT</code> <code>75 website tests</code></p>
+<p><a href="https://fullstack-security-audit-sg.netlify.app/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/SaiGaneshhtml/fullstack-security-audit">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/SaiGaneshhtml/websocket-chat-demo"><img src="./assets/open-line.webp" alt="Open Line: a message flies from one person through the server to everyone" width="100%"/></a>
+<h3>Open Line, a WebSocket chat</h3>
+<p>Type a message and watch it fly through the server to everyone at once. Reconnects by itself when the line drops.</p>
+<p><code>Node.js</code> <code>WebSocket</code> <code>JavaScript</code> <code>12 tests</code></p>
+<p><a href="https://github.com/SaiGaneshhtml/websocket-chat-demo"><b>Code</b></a>, runs in one minute</p>
+</td>
+</tr>
+</table>
 
-## 👋 What I do
+**Also worth a look:** [Agentic AI with Python](https://github.com/SaiGaneshhtml/AgenticAI) (agents, RAG, LangGraph), a [dental clinic dashboard](https://github.com/SaiGaneshhtml/dental-clinic-dashboard) in React, and the [CI/CD pipeline](https://github.com/SaiGaneshhtml/docker-devops) that adds finished projects to my portfolio by itself.
 
-I build responsive dashboards and web apps with **Angular, React, Node.js and MongoDB**, and I'm building with **Python and agentic AI**. On a 5G O-RAN research platform, I have:
+## At work
 
-- 📡 Built **real-time KPI dashboards** and network topology visualizations
-- 🔌 Integrated **REST APIs** with Open5GS, SMO and ONAP
-- 📊 Created interactive data visualizations with **Chart.js**
-- 🧩 Shipped tooling such as a Git artifact manager inside the SMO-UI project
+On a 5G O-RAN research platform I have
 
-## 🚀 Featured Projects
+- built live KPI dashboards and network topology views in Angular
+- connected REST APIs from Open5GS, SMO and ONAP
+- made a Git artifact manager used inside the SMO-UI project
 
-### 📶 NetPulse 5G
+## Tools I use
 
-One dashboard for 5G network health: KPIs, alarms and hardware, updated live (simulated demo data).
+<table>
+<tr><td><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=angular,react,ts,js,redux,threejs,tailwind,html,css" alt="Angular, React, TypeScript, JavaScript, Redux, Three.js, Tailwind CSS, HTML, CSS" height="40"/></td></tr>
+<tr><td><b>Backend and data</b></td><td><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,python,fastapi" alt="Node.js, Express, MongoDB, Python, FastAPI" height="40"/></td></tr>
+<tr><td><b>Shipping</b></td><td><img src="https://skillicons.dev/icons?i=docker,githubactions,git,github,gitlab,netlify,postman" alt="Docker, GitHub Actions, Git, GitHub, GitLab, Netlify, Postman" height="40"/></td></tr>
+</table>
 
-<a href="https://netpluse-5g-live.netlify.app/"><img src="https://raw.githubusercontent.com/SaiGaneshhtml/netpulse-5g/main/docs/screenshots/overview.png" alt="NetPulse 5G overview screen" width="85%"/></a>
-
-`Angular` `TypeScript` `Node.js` `Express` `MongoDB` `Docker` `GitHub Actions` · **27 backend + 84 frontend tests**
-
-[![Live demo](https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-22D3EE?style=for-the-badge&logoColor=white)](https://netpluse-5g-live.netlify.app/) [![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logoColor=white)](https://github.com/SaiGaneshhtml/netpulse-5g)
-
-### 🔐 Fullstack Security Audit Platform
-
-Security event logging with JWT login, role-based access and an admin audit dashboard.
-
-`Angular 18` `Node.js` `Express` `MongoDB` `Docker Compose` · **61 unit tests**
-
-[![Live demo](https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-22D3EE?style=for-the-badge&logoColor=white)](https://fullstack-security-audit-sg.netlify.app/) [![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logoColor=white)](https://github.com/SaiGaneshhtml/fullstack-security-audit)
-
-### 🤖 Agentic AI with Python
-
-Hands-on code covering LangGraph, RAG, LLMs, Pydantic and async Python.
-
-[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logoColor=white)](https://github.com/SaiGaneshhtml/AgenticAI)
-
-## 🛠️ Tech Stack
-
-**Frontend**
-
-![HTML5](https://skillicons.dev/icons?i=html,css,js,ts,angular,react,redux,webpack&theme=dark)
-![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white)
-![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
-
-**Backend & Data**
-
-![Backend](https://skillicons.dev/icons?i=nodejs,express,mongodb,python&theme=dark)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white)
-
-**Tools & DevOps**
-
-![Tools](https://skillicons.dev/icons?i=git,github,gitlab,docker,prometheus,jira,npm,yarn,postman,vscode&theme=dark)
-
----
-
-## 📊 GitHub Activity
+Also RxJS, Chart.js, InfluxDB, Prometheus and Jira.
 
 <div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=SaiGaneshhtml&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" width="70%"/>
-
-</div>
-
-<div align="center">
-
-**Let's build something great together.** ✨
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" alt="footer"/>
-
+<br/>
+<img src="https://streak-stats.demolab.com/?user=SaiGaneshhtml&theme=transparent&hide_border=true&ring=2347F5&fire=F47230&currStreakLabel=2347F5" alt="GitHub contribution streak" width="70%"/>
 </div>
