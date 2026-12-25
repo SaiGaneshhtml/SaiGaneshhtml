@@ -73,7 +73,4 @@ On a 5G O-RAN research platform I have
 
 Also RxJS, Chart.js, InfluxDB, Prometheus and Jira.
 
-<div align="center">
-<br/>
-<img src="https://streak-stats.demolab.com/?user=SaiGaneshhtml&theme=transparent&hide_border=true&ring=2347F5&fire=F47230&currStreakLabel=2347F5" alt="GitHub contribution streak" width="70%"/>
-</div>
+**Currently building:** AI agents with Python, RAG and LangGraph. Follow along in [AgenticAI](https://github.com/SaiGaneshhtml/AgenticAI).
