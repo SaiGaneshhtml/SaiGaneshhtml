@@ -21,9 +21,9 @@ I build web apps that people understand at first sight, from the database to the
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://netpluse-5g-live.netlify.app/"><img src="./assets/netpulse.webp" alt="NetPulse 5G: the sun crosses the sky above five radio towers, then a storm shows where one is down" width="100%"/></a>
+<a href="https://netpluse-5g-live.netlify.app/"><img src="./assets/netpulse.webp" alt="NetPulse 5G: a storm shows which radio tower is down, then the Agent 5G chat finds the cause and fixes it after a yes" width="100%"/></a>
 <h3>NetPulse 5G</h3>
-<p>Is the mobile network healthy? Look at the sky. Live charts, alarms and a map show the rest. Runs on simulated data.</p>
+<p>Is the mobile network healthy? Look at the sky. Live charts, alarms and a map show the rest, and an AI guide answers your questions. Runs on simulated data.</p>
 <p><code>Angular</code> <code>Node.js</code> <code>MongoDB</code> <code>Docker</code> <code>120 tests</code></p>
 <p><a href="https://netpluse-5g-live.netlify.app/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/SaiGaneshhtml/netpulse-5g">Code</a></p>
 </td>
@@ -33,6 +33,17 @@ I build web apps that people understand at first sight, from the database to the
 <p>Follow one message from a phone to the internet through a 3D world you can turn and take apart. No jargon needed.</p>
 <p><code>Three.js</code> <code>JavaScript</code> <code>Tailwind CSS</code></p>
 <p><a href="https://5g-decoded.netlify.app"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/SaiGaneshhtml/5g-decoded">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/SaiGaneshhtml/agent-5g"><img src="./assets/agent-5g.webp" alt="Agent 5G: a small robot sees that the database stopped, explains why with proof, and starts it again after a yes" width="100%"/></a>
+</td>
+<td width="50%" valign="top">
+<h3>Agent 5G, an AI agent that finds what broke</h3>
+<p>It watches any app in Docker. When something fails, it finds the cause, shows proof and offers a fix. Nothing runs without your yes.</p>
+<p><code>Python</code> <code>LangGraph</code> <code>Gemini</code> <code>RAG</code> <code>FastAPI</code> <code>React</code> <code>Docker</code></p>
+<p><a href="https://github.com/SaiGaneshhtml/agent-5g/blob/main/docs/demo.mp4"><b>Watch the demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/SaiGaneshhtml/agent-5g">Code</a></p>
 </td>
 </tr>
 <tr>
