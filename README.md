@@ -43,7 +43,7 @@ I build web apps that people understand at first sight, from the database to the
 <h3>Agent 5G, an AI agent that finds what broke</h3>
 <p>It watches any app in Docker. When something fails, it finds the cause, shows proof and offers a fix. Nothing runs without your yes.</p>
 <p><code>Python</code> <code>LangGraph</code> <code>Gemini</code> <code>RAG</code> <code>FastAPI</code> <code>React</code> <code>Docker</code></p>
-<p><a href="https://github.com/SaiGaneshhtml/agent-5g/blob/main/docs/demo.mp4"><b>Watch the demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/SaiGaneshhtml/agent-5g">Code</a></p>
+<p><a href="https://github.com/SaiGaneshhtml/agent-5g">Code</a></p>
 </td>
 </tr>
 <tr>
